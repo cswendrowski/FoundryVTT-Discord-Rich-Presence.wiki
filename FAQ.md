@@ -12,4 +12,16 @@
 
 **Q:** My GM has set this up on his server, but I'm not interested / can't run the Companion API. How can I disable this for my User?
 
-**A:** Disable the `Should the module attempt to launch the Companion API if it's not running?` option in Module Settings
+**A:** Disable the `Enabled for this client` option in Module Settings
+
+***
+
+**Q:** Can I voice chat with someone using just the Discord desktop app?
+
+**A:** Sadly, no - the Discord desktop app uses a different voice network than the GameSDK does. You can only talk with other users who are also using this module
+
+***
+
+**Q:** Does this support cross-talking with the built-in Foundry A/V?
+
+**A:** Currently no - this module provides voice-only via the Discord GameSDK network. You'll want to align on either / or with your group.
