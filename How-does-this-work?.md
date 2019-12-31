@@ -21,10 +21,12 @@ Everyone is now in the Lobby, so they can advance to Playing the game, which rem
 
 ![](https://i.imgur.com/iu1pMo5.png)
 
+Additionally, Discord GameSDK provides voice via a *parallel* Discord network. It's all of the same quality and connection options as the main Discord app, but dedicated to GameSDK usage only. It's goal is "provide easy voice lobbies for games". URPSA might allow you to talk smack with your opponent via this network. Since the network is separate, you can talk to a friend about strategy in the Discord app while also talking smack with your opponent in URPSA. The downside of this is that you can't cross the streams - despite both being powered by Discord, GameSDK voice lobbies can never talk with App voice lobbies.
+
 # How this Module ~~abuses~~ works with the Discord GameSDK
 
 There's a few core problems with the above approach when it comes to adding Rich Presence to Foundry -
-1) Foundry (except for the host), is not installed on your machine, it runs in the browser
+1) Foundry (unless your PC is the host), is not installed on your machine, it runs in the browser
 2) The browser cannot talk to Discord through the GameSDK due to sandboxing
 3) The Companion API running does not always mean the User is in Foundry
 
@@ -48,7 +50,9 @@ If the Companion API can't be reached, the Module attempts to launch it using th
 
 If the API can be reached, the Companion takes care of displaying the Rich Presence, updating from the module every 15 seconds.
 
-Once the User leaves the page, the Module tells the Companion API to remove status and close itself. If the API misses this message because the browser window closed too soon, it'll do the same itself after a minute of no messages. No need for you to launch nor close the Companion yourself after first launch!
+Once the User leaves the page, the Module tells the Companion API to remove status and close itself. If the API misses this message because the browser window closed too soon, it'll do the same itself after a minute of no messages. No need for you to launch nor close the Companion yourself after first launch unless you want to leave the companion running constantly!
+
+The Module also has buttons for control of Voice - using websockets for a persistent and real-time connection, clicking a button in Foundry will almost immediately join, leave, mute, or deafen voice chat. Discord GameSDK will also send the Module info about who is currently talking (delivered through the Companion as always), which is rendered in Foundry.
 
 # Handling Joins
 
