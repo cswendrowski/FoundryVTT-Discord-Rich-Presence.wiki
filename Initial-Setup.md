@@ -1,10 +1,18 @@
 # On the Foundry side
 
+**Foundry 0.4.X**
 Install the latest Module using the url `https://raw.githubusercontent.com/cswendrowski/FoundryVTT-Discord-Rich-Presence/master/module.json`.
+
+**Foundry 0.3.X**
+Install the latest Module using the url `https://raw.githubusercontent.com/cswendrowski/FoundryVTT-Discord-Rich-Presence/0.3.9/module.json`.
 
 Launch a World, go to `Module Management`, and turn on `Discord Rich Presence`.
 
-Configure the Module settings. All display Text settings can insert any Foundry value using `[[ <VALUE> ]]` syntax.
+Configure the Module settings. 
+
+**For each and every user**, turn on the "Enabled for this client" setting
+
+All display Text settings can insert any Foundry value using `[[ <VALUE> ]]` syntax.
 
 The defaults of the settings show how this is used - For example, `Playing as [[game.user.character.name]]` while having a chosen Actor of "Leeroy Jenkins" will render out `Playing as Leeroy Jenkins` in Discord
 
