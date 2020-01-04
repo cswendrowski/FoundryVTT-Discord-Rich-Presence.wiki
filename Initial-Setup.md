@@ -28,8 +28,8 @@ The defaults of the settings show how this is used - For example, `Playing as [[
 
 # On the Companion App Side
 
-Install the latest matching Companion API from https://github.com/cswendrowski/FoundryVTT-Discord-Rich-Presence/releases
+On each *Client* machine (not the server!), install the latest matching Companion API from https://github.com/cswendrowski/FoundryVTT-Discord-Rich-Presence/releases
 
 A Module of version `1.X.Y` will always be compatible with a Companion API of `1.X.Y`. Module `1.7.1` will work with Companion API `1.2.5` for instance.
 
-**Run the Companion API at least once** - on first run, the API registers itself with Discord as well as with your OS so that `foundryvtt-richpresence://run` launches it. After first run, the Module will control the API's lifecycle.
+**Run the Companion API at least once (per machine)** - on first run, the API registers itself with Discord as well as with your OS so that `foundryvtt-richpresence://run` launches it. After first run, the Module will control the API's lifecycle.
