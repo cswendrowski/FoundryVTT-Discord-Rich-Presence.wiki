@@ -33,3 +33,5 @@ On each *Client* machine (not the server!), install the latest matching Companio
 A Module of version `1.X.Y` will always be compatible with a Companion API of `1.X.Y`. Module `1.7.1` will work with Companion API `1.2.5` for instance.
 
 **Run the Companion API at least once (per machine)** - on first run, the API registers itself with Discord as well as with your OS so that `foundryvtt-richpresence://run` launches it. After first run, the Module will control the API's lifecycle.
+
+Mac specific info: [imore.com/how-open-apps-anywhere-macos-catalina-and-mojave](imore.com/how-open-apps-anywhere-macos-catalina-and-mojave)
